@@ -1,9 +1,9 @@
 function shortcut(s1, s2) {
-	if(str1 == "" || str2c == ""){
+	if(s1 == "" || s2 == ""){
 		return "";
 	
 	}
-	return str1[0] + str2[0];
+	return s1[0] + s2[0];
   // your code here
 }
 console.log(shortcut("Amnesty", "International")); // AI
